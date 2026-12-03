@@ -1,0 +1,6 @@
+name = "VerifiedSort"
+version = "0.1.0"
+defaultTargets = ["VerifiedSort"]
+
+[[lean_lib]]
+name = "VerifiedSort"
